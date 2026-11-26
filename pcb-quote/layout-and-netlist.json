@@ -1,0 +1,1180 @@
+{
+  "board_mm": [
+    80.0,
+    60.0
+  ],
+  "groups": [
+    [
+      "KEYS",
+      10,
+      34,
+      [
+        "GND",
+        "K1",
+        "K2",
+        "K3",
+        "K4",
+        "K5",
+        "K6",
+        "K7",
+        "K8"
+      ]
+    ],
+    [
+      "DISPLAY",
+      28,
+      34,
+      [
+        "3V3",
+        "GND",
+        "SCK",
+        "MOSI",
+        "CS",
+        "DC",
+        "RST",
+        "BL"
+      ]
+    ],
+    [
+      "JOYSTICK",
+      46,
+      34,
+      [
+        "3V3",
+        "GND",
+        "X",
+        "Y",
+        "SW"
+      ]
+    ],
+    [
+      "ENCODER",
+      64,
+      34,
+      [
+        "GND",
+        "A",
+        "B",
+        "SW"
+      ]
+    ],
+    [
+      "SLIDER",
+      10,
+      10,
+      [
+        "3V3",
+        "GND",
+        "SIG"
+      ]
+    ],
+    [
+      "HAPTIC",
+      28,
+      10,
+      [
+        "3V3",
+        "GND",
+        "SDA",
+        "SCL"
+      ]
+    ],
+    [
+      "RGB",
+      46,
+      10,
+      [
+        "5V",
+        "GND",
+        "DATA"
+      ]
+    ],
+    [
+      "KEY-LED",
+      64,
+      10,
+      [
+        "5V",
+        "GND",
+        "DATA"
+      ]
+    ]
+  ],
+  "nets": [
+    {
+      "id": 1,
+      "net": "KEYS_GND",
+      "signal": "GND",
+      "peripheral": "J1.1",
+      "host": "J2.1"
+    },
+    {
+      "id": 2,
+      "net": "KEYS_K1",
+      "signal": "K1",
+      "peripheral": "J1.2",
+      "host": "J2.2"
+    },
+    {
+      "id": 3,
+      "net": "KEYS_K2",
+      "signal": "K2",
+      "peripheral": "J1.3",
+      "host": "J2.3"
+    },
+    {
+      "id": 4,
+      "net": "KEYS_K3",
+      "signal": "K3",
+      "peripheral": "J1.4",
+      "host": "J2.4"
+    },
+    {
+      "id": 5,
+      "net": "KEYS_K4",
+      "signal": "K4",
+      "peripheral": "J1.5",
+      "host": "J2.5"
+    },
+    {
+      "id": 6,
+      "net": "KEYS_K5",
+      "signal": "K5",
+      "peripheral": "J1.6",
+      "host": "J2.6"
+    },
+    {
+      "id": 7,
+      "net": "KEYS_K6",
+      "signal": "K6",
+      "peripheral": "J1.7",
+      "host": "J2.7"
+    },
+    {
+      "id": 8,
+      "net": "KEYS_K7",
+      "signal": "K7",
+      "peripheral": "J1.8",
+      "host": "J2.8"
+    },
+    {
+      "id": 9,
+      "net": "KEYS_K8",
+      "signal": "K8",
+      "peripheral": "J1.9",
+      "host": "J2.9"
+    },
+    {
+      "id": 10,
+      "net": "DISPLAY_3V3",
+      "signal": "3V3",
+      "peripheral": "J3.1",
+      "host": "J4.1"
+    },
+    {
+      "id": 11,
+      "net": "DISPLAY_GND",
+      "signal": "GND",
+      "peripheral": "J3.2",
+      "host": "J4.2"
+    },
+    {
+      "id": 12,
+      "net": "DISPLAY_SCK",
+      "signal": "SCK",
+      "peripheral": "J3.3",
+      "host": "J4.3"
+    },
+    {
+      "id": 13,
+      "net": "DISPLAY_MOSI",
+      "signal": "MOSI",
+      "peripheral": "J3.4",
+      "host": "J4.4"
+    },
+    {
+      "id": 14,
+      "net": "DISPLAY_CS",
+      "signal": "CS",
+      "peripheral": "J3.5",
+      "host": "J4.5"
+    },
+    {
+      "id": 15,
+      "net": "DISPLAY_DC",
+      "signal": "DC",
+      "peripheral": "J3.6",
+      "host": "J4.6"
+    },
+    {
+      "id": 16,
+      "net": "DISPLAY_RST",
+      "signal": "RST",
+      "peripheral": "J3.7",
+      "host": "J4.7"
+    },
+    {
+      "id": 17,
+      "net": "DISPLAY_BL",
+      "signal": "BL",
+      "peripheral": "J3.8",
+      "host": "J4.8"
+    },
+    {
+      "id": 18,
+      "net": "JOYSTICK_3V3",
+      "signal": "3V3",
+      "peripheral": "J5.1",
+      "host": "J6.1"
+    },
+    {
+      "id": 19,
+      "net": "JOYSTICK_GND",
+      "signal": "GND",
+      "peripheral": "J5.2",
+      "host": "J6.2"
+    },
+    {
+      "id": 20,
+      "net": "JOYSTICK_X",
+      "signal": "X",
+      "peripheral": "J5.3",
+      "host": "J6.3"
+    },
+    {
+      "id": 21,
+      "net": "JOYSTICK_Y",
+      "signal": "Y",
+      "peripheral": "J5.4",
+      "host": "J6.4"
+    },
+    {
+      "id": 22,
+      "net": "JOYSTICK_SW",
+      "signal": "SW",
+      "peripheral": "J5.5",
+      "host": "J6.5"
+    },
+    {
+      "id": 23,
+      "net": "ENCODER_GND",
+      "signal": "GND",
+      "peripheral": "J7.1",
+      "host": "J8.1"
+    },
+    {
+      "id": 24,
+      "net": "ENCODER_A",
+      "signal": "A",
+      "peripheral": "J7.2",
+      "host": "J8.2"
+    },
+    {
+      "id": 25,
+      "net": "ENCODER_B",
+      "signal": "B",
+      "peripheral": "J7.3",
+      "host": "J8.3"
+    },
+    {
+      "id": 26,
+      "net": "ENCODER_SW",
+      "signal": "SW",
+      "peripheral": "J7.4",
+      "host": "J8.4"
+    },
+    {
+      "id": 27,
+      "net": "SLIDER_3V3",
+      "signal": "3V3",
+      "peripheral": "J9.1",
+      "host": "J10.1"
+    },
+    {
+      "id": 28,
+      "net": "SLIDER_GND",
+      "signal": "GND",
+      "peripheral": "J9.2",
+      "host": "J10.2"
+    },
+    {
+      "id": 29,
+      "net": "SLIDER_SIG",
+      "signal": "SIG",
+      "peripheral": "J9.3",
+      "host": "J10.3"
+    },
+    {
+      "id": 30,
+      "net": "HAPTIC_3V3",
+      "signal": "3V3",
+      "peripheral": "J11.1",
+      "host": "J12.1"
+    },
+    {
+      "id": 31,
+      "net": "HAPTIC_GND",
+      "signal": "GND",
+      "peripheral": "J11.2",
+      "host": "J12.2"
+    },
+    {
+      "id": 32,
+      "net": "HAPTIC_SDA",
+      "signal": "SDA",
+      "peripheral": "J11.3",
+      "host": "J12.3"
+    },
+    {
+      "id": 33,
+      "net": "HAPTIC_SCL",
+      "signal": "SCL",
+      "peripheral": "J11.4",
+      "host": "J12.4"
+    },
+    {
+      "id": 34,
+      "net": "RGB_5V",
+      "signal": "5V",
+      "peripheral": "J13.1",
+      "host": "J14.1"
+    },
+    {
+      "id": 35,
+      "net": "RGB_GND",
+      "signal": "GND",
+      "peripheral": "J13.2",
+      "host": "J14.2"
+    },
+    {
+      "id": 36,
+      "net": "RGB_DATA",
+      "signal": "DATA",
+      "peripheral": "J13.3",
+      "host": "J14.3"
+    },
+    {
+      "id": 37,
+      "net": "KEY-LED_5V",
+      "signal": "5V",
+      "peripheral": "J15.1",
+      "host": "J16.1"
+    },
+    {
+      "id": 38,
+      "net": "KEY-LED_GND",
+      "signal": "GND",
+      "peripheral": "J15.2",
+      "host": "J16.2"
+    },
+    {
+      "id": 39,
+      "net": "KEY-LED_DATA",
+      "signal": "DATA",
+      "peripheral": "J15.3",
+      "host": "J16.3"
+    }
+  ],
+  "pads": [
+    {
+      "x": 10,
+      "y": 34.0,
+      "square": true,
+      "net": 1
+    },
+    {
+      "x": 20,
+      "y": 34.0,
+      "square": true,
+      "net": 1
+    },
+    {
+      "x": 10,
+      "y": 36.54,
+      "square": false,
+      "net": 2
+    },
+    {
+      "x": 20,
+      "y": 36.54,
+      "square": false,
+      "net": 2
+    },
+    {
+      "x": 10,
+      "y": 39.08,
+      "square": false,
+      "net": 3
+    },
+    {
+      "x": 20,
+      "y": 39.08,
+      "square": false,
+      "net": 3
+    },
+    {
+      "x": 10,
+      "y": 41.62,
+      "square": false,
+      "net": 4
+    },
+    {
+      "x": 20,
+      "y": 41.62,
+      "square": false,
+      "net": 4
+    },
+    {
+      "x": 10,
+      "y": 44.16,
+      "square": false,
+      "net": 5
+    },
+    {
+      "x": 20,
+      "y": 44.16,
+      "square": false,
+      "net": 5
+    },
+    {
+      "x": 10,
+      "y": 46.7,
+      "square": false,
+      "net": 6
+    },
+    {
+      "x": 20,
+      "y": 46.7,
+      "square": false,
+      "net": 6
+    },
+    {
+      "x": 10,
+      "y": 49.24,
+      "square": false,
+      "net": 7
+    },
+    {
+      "x": 20,
+      "y": 49.24,
+      "square": false,
+      "net": 7
+    },
+    {
+      "x": 10,
+      "y": 51.78,
+      "square": false,
+      "net": 8
+    },
+    {
+      "x": 20,
+      "y": 51.78,
+      "square": false,
+      "net": 8
+    },
+    {
+      "x": 10,
+      "y": 54.32,
+      "square": false,
+      "net": 9
+    },
+    {
+      "x": 20,
+      "y": 54.32,
+      "square": false,
+      "net": 9
+    },
+    {
+      "x": 28,
+      "y": 34.0,
+      "square": true,
+      "net": 10
+    },
+    {
+      "x": 38,
+      "y": 34.0,
+      "square": true,
+      "net": 10
+    },
+    {
+      "x": 28,
+      "y": 36.54,
+      "square": false,
+      "net": 11
+    },
+    {
+      "x": 38,
+      "y": 36.54,
+      "square": false,
+      "net": 11
+    },
+    {
+      "x": 28,
+      "y": 39.08,
+      "square": false,
+      "net": 12
+    },
+    {
+      "x": 38,
+      "y": 39.08,
+      "square": false,
+      "net": 12
+    },
+    {
+      "x": 28,
+      "y": 41.62,
+      "square": false,
+      "net": 13
+    },
+    {
+      "x": 38,
+      "y": 41.62,
+      "square": false,
+      "net": 13
+    },
+    {
+      "x": 28,
+      "y": 44.16,
+      "square": false,
+      "net": 14
+    },
+    {
+      "x": 38,
+      "y": 44.16,
+      "square": false,
+      "net": 14
+    },
+    {
+      "x": 28,
+      "y": 46.7,
+      "square": false,
+      "net": 15
+    },
+    {
+      "x": 38,
+      "y": 46.7,
+      "square": false,
+      "net": 15
+    },
+    {
+      "x": 28,
+      "y": 49.24,
+      "square": false,
+      "net": 16
+    },
+    {
+      "x": 38,
+      "y": 49.24,
+      "square": false,
+      "net": 16
+    },
+    {
+      "x": 28,
+      "y": 51.78,
+      "square": false,
+      "net": 17
+    },
+    {
+      "x": 38,
+      "y": 51.78,
+      "square": false,
+      "net": 17
+    },
+    {
+      "x": 46,
+      "y": 34.0,
+      "square": true,
+      "net": 18
+    },
+    {
+      "x": 56,
+      "y": 34.0,
+      "square": true,
+      "net": 18
+    },
+    {
+      "x": 46,
+      "y": 36.54,
+      "square": false,
+      "net": 19
+    },
+    {
+      "x": 56,
+      "y": 36.54,
+      "square": false,
+      "net": 19
+    },
+    {
+      "x": 46,
+      "y": 39.08,
+      "square": false,
+      "net": 20
+    },
+    {
+      "x": 56,
+      "y": 39.08,
+      "square": false,
+      "net": 20
+    },
+    {
+      "x": 46,
+      "y": 41.62,
+      "square": false,
+      "net": 21
+    },
+    {
+      "x": 56,
+      "y": 41.62,
+      "square": false,
+      "net": 21
+    },
+    {
+      "x": 46,
+      "y": 44.16,
+      "square": false,
+      "net": 22
+    },
+    {
+      "x": 56,
+      "y": 44.16,
+      "square": false,
+      "net": 22
+    },
+    {
+      "x": 64,
+      "y": 34.0,
+      "square": true,
+      "net": 23
+    },
+    {
+      "x": 74,
+      "y": 34.0,
+      "square": true,
+      "net": 23
+    },
+    {
+      "x": 64,
+      "y": 36.54,
+      "square": false,
+      "net": 24
+    },
+    {
+      "x": 74,
+      "y": 36.54,
+      "square": false,
+      "net": 24
+    },
+    {
+      "x": 64,
+      "y": 39.08,
+      "square": false,
+      "net": 25
+    },
+    {
+      "x": 74,
+      "y": 39.08,
+      "square": false,
+      "net": 25
+    },
+    {
+      "x": 64,
+      "y": 41.62,
+      "square": false,
+      "net": 26
+    },
+    {
+      "x": 74,
+      "y": 41.62,
+      "square": false,
+      "net": 26
+    },
+    {
+      "x": 10,
+      "y": 10.0,
+      "square": true,
+      "net": 27
+    },
+    {
+      "x": 20,
+      "y": 10.0,
+      "square": true,
+      "net": 27
+    },
+    {
+      "x": 10,
+      "y": 12.54,
+      "square": false,
+      "net": 28
+    },
+    {
+      "x": 20,
+      "y": 12.54,
+      "square": false,
+      "net": 28
+    },
+    {
+      "x": 10,
+      "y": 15.08,
+      "square": false,
+      "net": 29
+    },
+    {
+      "x": 20,
+      "y": 15.08,
+      "square": false,
+      "net": 29
+    },
+    {
+      "x": 28,
+      "y": 10.0,
+      "square": true,
+      "net": 30
+    },
+    {
+      "x": 38,
+      "y": 10.0,
+      "square": true,
+      "net": 30
+    },
+    {
+      "x": 28,
+      "y": 12.54,
+      "square": false,
+      "net": 31
+    },
+    {
+      "x": 38,
+      "y": 12.54,
+      "square": false,
+      "net": 31
+    },
+    {
+      "x": 28,
+      "y": 15.08,
+      "square": false,
+      "net": 32
+    },
+    {
+      "x": 38,
+      "y": 15.08,
+      "square": false,
+      "net": 32
+    },
+    {
+      "x": 28,
+      "y": 17.62,
+      "square": false,
+      "net": 33
+    },
+    {
+      "x": 38,
+      "y": 17.62,
+      "square": false,
+      "net": 33
+    },
+    {
+      "x": 46,
+      "y": 10.0,
+      "square": true,
+      "net": 34
+    },
+    {
+      "x": 56,
+      "y": 10.0,
+      "square": true,
+      "net": 34
+    },
+    {
+      "x": 46,
+      "y": 12.54,
+      "square": false,
+      "net": 35
+    },
+    {
+      "x": 56,
+      "y": 12.54,
+      "square": false,
+      "net": 35
+    },
+    {
+      "x": 46,
+      "y": 15.08,
+      "square": false,
+      "net": 36
+    },
+    {
+      "x": 56,
+      "y": 15.08,
+      "square": false,
+      "net": 36
+    },
+    {
+      "x": 64,
+      "y": 10.0,
+      "square": true,
+      "net": 37
+    },
+    {
+      "x": 74,
+      "y": 10.0,
+      "square": true,
+      "net": 37
+    },
+    {
+      "x": 64,
+      "y": 12.54,
+      "square": false,
+      "net": 38
+    },
+    {
+      "x": 74,
+      "y": 12.54,
+      "square": false,
+      "net": 38
+    },
+    {
+      "x": 64,
+      "y": 15.08,
+      "square": false,
+      "net": 39
+    },
+    {
+      "x": 74,
+      "y": 15.08,
+      "square": false,
+      "net": 39
+    }
+  ],
+  "tracks": [
+    {
+      "x1": 10,
+      "y1": 34.0,
+      "x2": 20,
+      "y2": 34.0,
+      "width": 0.6,
+      "net": 1
+    },
+    {
+      "x1": 10,
+      "y1": 36.54,
+      "x2": 20,
+      "y2": 36.54,
+      "width": 0.6,
+      "net": 2
+    },
+    {
+      "x1": 10,
+      "y1": 39.08,
+      "x2": 20,
+      "y2": 39.08,
+      "width": 0.6,
+      "net": 3
+    },
+    {
+      "x1": 10,
+      "y1": 41.62,
+      "x2": 20,
+      "y2": 41.62,
+      "width": 0.6,
+      "net": 4
+    },
+    {
+      "x1": 10,
+      "y1": 44.16,
+      "x2": 20,
+      "y2": 44.16,
+      "width": 0.6,
+      "net": 5
+    },
+    {
+      "x1": 10,
+      "y1": 46.7,
+      "x2": 20,
+      "y2": 46.7,
+      "width": 0.6,
+      "net": 6
+    },
+    {
+      "x1": 10,
+      "y1": 49.24,
+      "x2": 20,
+      "y2": 49.24,
+      "width": 0.6,
+      "net": 7
+    },
+    {
+      "x1": 10,
+      "y1": 51.78,
+      "x2": 20,
+      "y2": 51.78,
+      "width": 0.6,
+      "net": 8
+    },
+    {
+      "x1": 10,
+      "y1": 54.32,
+      "x2": 20,
+      "y2": 54.32,
+      "width": 0.6,
+      "net": 9
+    },
+    {
+      "x1": 28,
+      "y1": 34.0,
+      "x2": 38,
+      "y2": 34.0,
+      "width": 0.6,
+      "net": 10
+    },
+    {
+      "x1": 28,
+      "y1": 36.54,
+      "x2": 38,
+      "y2": 36.54,
+      "width": 0.6,
+      "net": 11
+    },
+    {
+      "x1": 28,
+      "y1": 39.08,
+      "x2": 38,
+      "y2": 39.08,
+      "width": 0.6,
+      "net": 12
+    },
+    {
+      "x1": 28,
+      "y1": 41.62,
+      "x2": 38,
+      "y2": 41.62,
+      "width": 0.6,
+      "net": 13
+    },
+    {
+      "x1": 28,
+      "y1": 44.16,
+      "x2": 38,
+      "y2": 44.16,
+      "width": 0.6,
+      "net": 14
+    },
+    {
+      "x1": 28,
+      "y1": 46.7,
+      "x2": 38,
+      "y2": 46.7,
+      "width": 0.6,
+      "net": 15
+    },
+    {
+      "x1": 28,
+      "y1": 49.24,
+      "x2": 38,
+      "y2": 49.24,
+      "width": 0.6,
+      "net": 16
+    },
+    {
+      "x1": 28,
+      "y1": 51.78,
+      "x2": 38,
+      "y2": 51.78,
+      "width": 0.6,
+      "net": 17
+    },
+    {
+      "x1": 46,
+      "y1": 34.0,
+      "x2": 56,
+      "y2": 34.0,
+      "width": 0.6,
+      "net": 18
+    },
+    {
+      "x1": 46,
+      "y1": 36.54,
+      "x2": 56,
+      "y2": 36.54,
+      "width": 0.6,
+      "net": 19
+    },
+    {
+      "x1": 46,
+      "y1": 39.08,
+      "x2": 56,
+      "y2": 39.08,
+      "width": 0.6,
+      "net": 20
+    },
+    {
+      "x1": 46,
+      "y1": 41.62,
+      "x2": 56,
+      "y2": 41.62,
+      "width": 0.6,
+      "net": 21
+    },
+    {
+      "x1": 46,
+      "y1": 44.16,
+      "x2": 56,
+      "y2": 44.16,
+      "width": 0.6,
+      "net": 22
+    },
+    {
+      "x1": 64,
+      "y1": 34.0,
+      "x2": 74,
+      "y2": 34.0,
+      "width": 0.6,
+      "net": 23
+    },
+    {
+      "x1": 64,
+      "y1": 36.54,
+      "x2": 74,
+      "y2": 36.54,
+      "width": 0.6,
+      "net": 24
+    },
+    {
+      "x1": 64,
+      "y1": 39.08,
+      "x2": 74,
+      "y2": 39.08,
+      "width": 0.6,
+      "net": 25
+    },
+    {
+      "x1": 64,
+      "y1": 41.62,
+      "x2": 74,
+      "y2": 41.62,
+      "width": 0.6,
+      "net": 26
+    },
+    {
+      "x1": 10,
+      "y1": 10.0,
+      "x2": 20,
+      "y2": 10.0,
+      "width": 0.6,
+      "net": 27
+    },
+    {
+      "x1": 10,
+      "y1": 12.54,
+      "x2": 20,
+      "y2": 12.54,
+      "width": 0.6,
+      "net": 28
+    },
+    {
+      "x1": 10,
+      "y1": 15.08,
+      "x2": 20,
+      "y2": 15.08,
+      "width": 0.6,
+      "net": 29
+    },
+    {
+      "x1": 28,
+      "y1": 10.0,
+      "x2": 38,
+      "y2": 10.0,
+      "width": 0.6,
+      "net": 30
+    },
+    {
+      "x1": 28,
+      "y1": 12.54,
+      "x2": 38,
+      "y2": 12.54,
+      "width": 0.6,
+      "net": 31
+    },
+    {
+      "x1": 28,
+      "y1": 15.08,
+      "x2": 38,
+      "y2": 15.08,
+      "width": 0.6,
+      "net": 32
+    },
+    {
+      "x1": 28,
+      "y1": 17.62,
+      "x2": 38,
+      "y2": 17.62,
+      "width": 0.6,
+      "net": 33
+    },
+    {
+      "x1": 46,
+      "y1": 10.0,
+      "x2": 56,
+      "y2": 10.0,
+      "width": 0.6,
+      "net": 34
+    },
+    {
+      "x1": 46,
+      "y1": 12.54,
+      "x2": 56,
+      "y2": 12.54,
+      "width": 0.6,
+      "net": 35
+    },
+    {
+      "x1": 46,
+      "y1": 15.08,
+      "x2": 56,
+      "y2": 15.08,
+      "width": 0.6,
+      "net": 36
+    },
+    {
+      "x1": 64,
+      "y1": 10.0,
+      "x2": 74,
+      "y2": 10.0,
+      "width": 0.6,
+      "net": 37
+    },
+    {
+      "x1": 64,
+      "y1": 12.54,
+      "x2": 74,
+      "y2": 12.54,
+      "width": 0.6,
+      "net": 38
+    },
+    {
+      "x1": 64,
+      "y1": 15.08,
+      "x2": 74,
+      "y2": 15.08,
+      "width": 0.6,
+      "net": 39
+    }
+  ],
+  "mounting_holes": [
+    [
+      4,
+      4
+    ],
+    [
+      76,
+      4
+    ],
+    [
+      4,
+      56
+    ],
+    [
+      76,
+      56
+    ]
+  ]
+}

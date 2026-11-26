@@ -1,0 +1,27 @@
+{
+  "status": "PASS - Gerber parsing and parameterized geometry checks; not an electrical or KiCad DRC signoff",
+  "dimensions_mm": [
+    80.0,
+    60.0
+  ],
+  "copper_layers": 2,
+  "pth_count": 78,
+  "npth_count": 4,
+  "isolated_nets": 39,
+  "minimum_copper_clearance_mm": 0.74,
+  "minimum_edge_clearance_mm": 4.78,
+  "minimum_mounting_hole_clearance_mm": 3.618,
+  "annular_ring_mm": 0.4,
+  "track_width_mm": 0.6,
+  "files": {
+    "codex-micro-quote-v1-NPTH.drl": 4,
+    "codex-micro-quote-v1-PTH.drl": 78,
+    "codex-micro-quote-v1.GBL": 78,
+    "codex-micro-quote-v1.GBO": 0,
+    "codex-micro-quote-v1.GBS": 82,
+    "codex-micro-quote-v1.GKO": 4,
+    "codex-micro-quote-v1.GTL": 117,
+    "codex-micro-quote-v1.GTO": 2968,
+    "codex-micro-quote-v1.GTS": 82
+  }
+}
